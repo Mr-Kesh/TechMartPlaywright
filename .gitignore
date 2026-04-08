@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+tests/traditional/playwright-report/
+tests/traditional/test-results/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
